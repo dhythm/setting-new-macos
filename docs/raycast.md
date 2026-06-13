@@ -19,6 +19,10 @@ Hotkey を設定（`⌥ + P`）。
 
 ### [Image Modification](https://www.raycast.com/HelloImSteven/sips)
 
+input / output を Clipboard に設定。
+
+![](../assets/img/raycast_extensions_image_modification.png)
+
 ### [Installed Extensions](https://www.raycast.com/pernielsentikaer/installed-extensions)
 
 ### Clipboard History
