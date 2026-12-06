@@ -3,8 +3,7 @@
 使用しているブラウザは以下のとおり。
 
 - Google Chrome
-- Comet
-- ChatGPT Atlas
+- Safari
 
 ## Google Chrome
 
@@ -41,12 +40,3 @@ Chromeでは複数のプロファイルを作成し、それぞれ異なる設�
 - 同期機能（Sync）を有効にすることで、各プロファイルの設定をクラウドに保存・同期できます
 
 ![Chrome Profile設定画面](../assets/img/chrome_profile.png)
-
-## Comet
-
-Chromium ベースのブラウザ。
-Sidekick が Perplexity に統合され、新しくできたブラウザ。
-
-## ChatGPT Atlas
-
-ChatGPT のブラウザアプリケーション。

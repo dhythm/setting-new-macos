@@ -8,15 +8,10 @@ Xcode Command Line Tools がない場合はインストールされる。
 
 ## 設定
 
-手動でパスを設定する。
-
 ```sh
-echo '# Set PATH, MANPATH, etc., for Homebrew.' >> /Users/<USERNAME>/.zprofile
-echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/<USERNAME>/.zprofile
-eval "$(/opt/homebrew/bin/brew shellenv)"
-```
+# パッケージマネージャー
+brew install mise
 
-```sh
 # Apple-diff だと一部使えないオプションがあるため更新
 brew install diffutils
 

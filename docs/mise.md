@@ -28,10 +28,22 @@ eval "$(mise activate zsh)"
 
 ### ツールのインストール
 
+`mise install` はインストールするだけ、`mise use` はインストールして使用するバージョンとして設定。
+
 ```sh
-mise install node@20
-mise install python@3.12
-mise install rust@1.75
+mise install node@lts
+mise install python@latest
+mise install rust@latest
+```
+
+グローバルインストールの場合はこちら。
+
+```sh
+mise use -g node@lts
+mise use -g python@latest
+mise use -g pnpm@latest
+mise use -g uv@latest
+mise use -g bun@latest
 ```
 
 ### プロジェクトごとのバージョン指定
@@ -42,11 +54,4 @@ mise install rust@1.75
 [tools]
 node = "20.0.0"
 python = "3.12.0"
-```
-
-### グローバルバージョンの設定
-
-```sh
-mise use --global node@20
-mise use --global python@3.12
 ```

@@ -2,7 +2,7 @@
 
 ## 事前準備
 
-### Google Chrome のインストール
+### [Google Chrome](docs/browser.md#google-chrome) のインストール
 
 標準ブラウザの変更。
 
@@ -75,79 +75,90 @@
 
 - キーリピートを有効化（長押しによる文字入力の無効化）
 
-## アプリケーション
+## 各種アプリケーション、環境の構築
 
-### ブラウザ
+### [Xcode](docs/xcode.md) のインストール
 
-#### [Google Chrome](docs/browser.md#google-chrome)
+Apple の統合開発環境（IDE）。iOS/macOS 開発に必須。Command Line Tools が含まれており、環境構築でも必要になることが多い。
+これを入れないと、標準インストールされた Git が動作しない。
 
-Google 製の Web ブラウザ。シェア No.1 で、拡張機能が豊富。プロファイル機能で個人用・仕事用を分けて管理できる。
+### [Ghostty](docs/ghostty.md) のインストール
 
-#### [Comet](docs/browser.md#comet)
+クロスプラットフォームのターミナルエミュレータ。軽量で高速。設定ファイルで細かくカスタマイズ可能。
 
-Chromium ベースのブラウザ。Sidekick が Perplexity に統合されて新しくできたブラウザ。
+### [Git / GitHub](docs/git-and-github.md) の設定
 
-#### [ChatGPT Atlas](docs/browser.md#chatgpt-atlas)
+バージョン管理システム。コードの履歴管理や共同開発に必須。GitHub はコードホスティングサービスとして広く使われている。
 
-ChatGPT のブラウザアプリケーション。AI 機能をブラウザから直接利用できる。
+### [Visual Studio Code](docs/vscode.md) の設定
 
-### 効率化
+Microsoft 製のコードエディタ。拡張機能が豊富で、多くの言語に対応。無料で高機能。
+GitHub 上で管理するセットアップ手順の更新に使用するため、早めにインストール。
 
-#### [Raycast](docs/raycast.md)
+### [Raycast](docs/raycast.md) のインストール
 
 macOS 用のランチャー・生産性向上ツール。Alfred の代替として人気。拡張機能が豊富で、アプリ起動、検索、クリップボード履歴などが便利。
 
-#### [Aqua Voice](docs/aqua-voice.md)
+### 音声入力ツールの設定
+
+#### Aqua Voice のインストール
 
 音声アシスタント。音声でタスクを実行できる。
+スピードが良い。自分の入力した内容を瞬時に文字にしてくれる
 
-#### [Typeless](docs/typeless.md)
+`Right Opt` キーをホットキーに設定。
 
-音声アシスタント。音声でタスクを実行できる。Aqua Voice と併用して確認中。
+#### Typeless のインストール
 
-#### [Voicebox](docs/voicebox.md)
+音声アシスタント。音声でタスクを実行できる。
+整文処理が魅力。メールなどオフィシャルな場面で、誤字脱字の少ない文章を作り出すことが可能。
 
-オープンソースの音声クローニングデスクトップアプリ。Qwen3-TTS によりテキストから自然な音声を生成し、ほぼ完璧な声の再現が可能。ローカル完結の ElevenLabs 代替として利用できる。
+`Right Cmd + /` をホットキーに設定。
 
-#### [ChatGPT](docs/chat-gpt.md)
+### [Homebrew](docs/homebrew.md)
 
-OpenAI の AI チャットアシスタント。コード生成、文章作成、質問応答などに利用。
+macOS 用のパッケージマネージャー。コマンドラインからアプリやツールを簡単にインストール・管理できる。
 
-#### [Claude](docs/claude.md)
+### [mise](docs/mise.md)
 
-Anthropic の AI チャットアシスタント。長文の処理やコード解析に優れている。
+ランタイムバージョン管理ツール。複数のプログラミング言語やツールのバージョンを統合管理できる。anyenv の後継として使える。
+
+### AI 環境の設定
+
+よく利用するコーディングエージェントは下記のとおり。
+デスクトップアプリはブラウザから取得する。
+
+- ChatGPT
+- Claude
+- Gemini
+- Grok / Grok Build
+- Devin
+- OpenCode
+
+CLI は別途インストールが必要。
+
+```sh
+brew install --cask codex
+brew install --cask claude-code
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+curl -fsSL https://x.ai/cli/unified/install.sh | bash
+brew install --cask devin-cli
+brew install anomalyco/tap/opencode-v2
+```
+
+### プログラミング言語
+
+#### [Python](docs/python.md)
+
+### [Docker Desktop for Mac](docs/docker.md)
+
+コンテナプラットフォーム。アプリケーションをコンテナ化して、環境に依存せず実行できる。
+
+### エディター・IDE
 
 #### [Obsidian](docs/obsidian.md)
 
 思考整理ツール。個人用の Notion に近い。Markdown ベースで、リンク機能が強力。ローカルファイル管理でプライバシーも安心。
-
-### 画像編集ツール
-
-#### [Skitch](docs/image-editing.md#skitch)
-
-画面キャプチャ・画像編集ツール。テキストや枠の追加、モザイク加工などが手軽にできる。Evernote 製だが単体でも使える。
-
-#### [Gapplin](docs/image-editing.md#gapplin)
-
-画像ビューア・編集ツール。軽量で高速な画像表示・編集が可能。
-
-### エディター・IDE
-
-#### [Visual Studio Code](docs/vscode.md)
-
-Microsoft 製のコードエディタ。拡張機能が豊富で、多くの言語に対応。無料で高機能。
-
-#### [Cursor](docs/cursor.md)
-
-AI 統合コードエディタ。VS Code ベースで、AI によるコード生成・補完機能が強力。
-
-#### [Kiro](docs/kiro.md)
-
-AWS 製のエディタ。AWS サービスとの統合が便利。最近はあまり使用していない。
-
-#### [Antigravity](docs/antigravity.md)
-
-Google 製のコードエディタ。Google の開発ツールとの統合が期待できる。
 
 #### [MacVim](docs/macvim.md)
 
@@ -161,45 +172,34 @@ Vim の後継エディタ。Lua による設定が可能で、拡張性が高い
 
 NeoVim ベースの IDE。設定済みの状態で使える NeoVim ディストリビューション。現状使用していない。
 
-#### [Xcode](docs/xcode.md)
-
-Apple の統合開発環境（IDE）。iOS/macOS 開発に必須。Command Line Tools が含まれており、環境構築でも必要になることが多い。ほぼ使用していない。
-
 #### [Android Studio](docs/android-studio.md)
 
 Android アプリケーション開発のための IDE。Google が提供する公式開発環境。ほぼ使用していない。
 
 ### コミュニケーション
 
-#### [Slack](docs/communication.md#slack)
+- Slack
+- Zoom
+- Discord
+- LINE
 
-チームコミュニケーションツール。チャンネル機能や統合アプリが豊富で、開発チームで広く使われている。
+### 画像・動画編集
 
-#### [Zoom](docs/communication.md#zoom)
+#### [Crafting Apps](https://getartcraft.com/apps)
 
-ビデオ会議ツール。リモートワークやオンライン会議で標準的に使われている。
+Adobe の無料版。AI Native で MCP が利用できる。
 
-#### [Discord](docs/communication.md#discord)
+#### [Blender](https://www.blender.org/)
 
-コミュニケーションプラットフォーム。ゲーマー向けだが、開発コミュニティでも人気。音声チャット機能が便利。
+3D モデリングツール。無料で使えて、MCP が利用可能。
 
-#### [LINE](docs/communication.md#line)
+#### [Skitch](docs/image-editing.md#skitch)
 
-メッセージングアプリ。日本で広く使われており、個人連絡に利用。
+画面キャプチャ・画像編集ツール。テキストや枠の追加、モザイク加工などが手軽にできる。Evernote 製だが単体でも使える。
 
-### ビジネスツール
+#### [Gapplin](docs/image-editing.md#gapplin)
 
-#### [Microsoft Word](docs/business.md#microsoft-word)
-
-Microsoft のワードプロセッサ。文書作成の標準ツール。
-
-#### [Microsoft Excel](docs/business.md#microsoft-excel)
-
-Microsoft の表計算ソフト。データ分析や集計に広く使われている。
-
-#### [Microsoft PowerPoint](docs/business.md#microsoft-powerpoint)
-
-Microsoft のプレゼンテーションソフト。スライド作成の標準ツール。
+画像ビューア・編集ツール。軽量で高速な画像表示・編集が可能。
 
 ### ターミナル
 
@@ -207,9 +207,9 @@ Microsoft のプレゼンテーションソフト。スライド作成の標準�
 
 macOS 用のターミナルエミュレータ。標準ターミナルより高機能で、分割ペイン、タブ機能などが便利。
 
-#### [Ghostty](docs/ghostty.md)
+#### [Oh My Zsh](docs/oh-my-zsh.md)
 
-クロスプラットフォームのターミナルエミュレータ。軽量で高速。設定ファイルで細かくカスタマイズ可能。
+Zsh のカスタマイズフレームワーク。テーマやプラグインが豊富で、ターミナルの見た目と機能を大幅に向上できる。
 
 ### フォント
 
@@ -225,45 +225,8 @@ Google が提供する日本語フォント。可読性が高く、日本語表�
 
 日本語フォント。ポップなデザインで、見出しなどに使える。
 
-### 開発環境・ツール
 
-#### [Homebrew](docs/homebrew.md)
-
-macOS 用のパッケージマネージャー。コマンドラインからアプリやツールを簡単にインストール・管理できる。
-
-#### [Oh My Zsh](docs/oh-my-zsh.md)
-
-Zsh のカスタマイズフレームワーク。テーマやプラグインが豊富で、ターミナルの見た目と機能を大幅に向上できる。
-
-#### [Git / GitHub](docs/git-and-github.md)
-
-バージョン管理システム。コードの履歴管理や共同開発に必須。GitHub はコードホスティングサービスとして広く使われている。
-
-#### [anyenv](docs/anyenv.md)
-
-プログラミング言語のバージョン管理ツール。rbenv、nodenv、pyenv などを統合管理できる。
-
-#### [Python](docs/python.md)
-
-プログラミング言語。データ分析、機械学習、Web 開発など幅広い用途で使われている。pyenv によるバージョン管理、Poetry や uv によるパッケージ管理に対応。
-
-#### [mise](docs/mise.md)
-
-ランタイムバージョン管理ツール。複数のプログラミング言語やツールのバージョンを統合管理できる。anyenv の後継として使える。
-
-#### [AWS cli](docs/aws-cli.md)
-
-AWS コマンドラインインターフェース。AWS サービスをコマンドラインから操作できる。
-
-#### [Slack for Developer](docs/slack-for-developer.md)
-
-開発者向け Slack クライアント。開発に特化した機能が追加されている。
-
-#### [Docker Desktop for Mac](docs/docker.md)
-
-コンテナプラットフォーム。アプリケーションをコンテナ化して、環境に依存せず実行できる。
-
-### データベース
+### データベース管理
 
 #### [DBeaver](docs/database.md#dbeaver)
 

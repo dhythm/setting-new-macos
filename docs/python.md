@@ -2,15 +2,7 @@
 
 ## インストール
 
-```sh
-pyenv install --list
-pyenv install <version>
-pyenv versions
-
-pyenv global <version>
-pyenv local <version>
-pyenv shell <version>
-```
+[mise](./mise.md) を利用する。
 
 ## パッケージ管理ツール
 
