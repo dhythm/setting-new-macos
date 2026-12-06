@@ -35,7 +35,7 @@
 `.obsidian/snippets` に CSS ファイルを配置する。
 `Settings > Appearance > CSS Snippets` で CSS ファイルを有効化する。
 
-![](../assets/img/obsidian_extensions_css_snippets_01.webp)
+![](../assets/img/obsidian_settings_css_snippets_01.webp)
 
 ## Tools
 
