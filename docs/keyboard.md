@@ -9,8 +9,8 @@
 - `Keyboard Shortcuts... > Spotlight` で `Show Spotlight search` を無効化
 - `Keyboard Shortcuts... > Modifier Keys` で `Caps Lock key` を `Control` に変更
 
-![](../assets/img/keyboard_01.png)
-![](../assets/img/keyboard_02.png)
-![](../assets/img/keyboard_03.png)
-![](../assets/img/keyboard_04.png)
-![](../assets/img/keyboard_05.png)
+![](../assets/img/keyboard_01.webp)
+![](../assets/img/keyboard_02.webp)
+![](../assets/img/keyboard_03.webp)
+![](../assets/img/keyboard_04.webp)
+![](../assets/img/keyboard_05.webp)

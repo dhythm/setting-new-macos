@@ -6,4 +6,4 @@
 - `Look up & data detectors` を `Tap with Three Fingers` に変更
 - `Tap to click` を ON に設定
 
-![](../assets/img/trackpad.png)
+![](../assets/img/trackpad.webp)

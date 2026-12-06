@@ -123,6 +123,8 @@ macOS 用のパッケージマネージャー。コマンドラインからア�
 
 ランタイムバージョン管理ツール。複数のプログラミング言語やツールのバージョンを統合管理できる。anyenv の後継として使える。
 
+---
+
 ### AI 環境の設定
 
 よく利用するコーディングエージェントは下記のとおり。
@@ -149,6 +151,70 @@ brew install anomalyco/tap/opencode-v2
 ### [Docker Desktop for Mac](docs/docker.md)
 
 コンテナプラットフォーム。アプリケーションをコンテナ化して、環境に依存せず実行できる。
+
+---
+
+### 遠隔操作可能にするための設定
+
+#### Tailscale のセットアップ
+
+接続元、接続先で同じTailnetに接続する。
+接続元 PC から `ping` で接続確認する。（デバイス名が `mac-mini` の場合）
+
+```sh
+ping mac-mini
+```
+
+#### SSH のセットアップ
+
+リモートログイン、画面共有のみ ON にします。
+
+![](./assets/img/sharing_01.webp)
+
+接続元の端末で SSH 鍵の作成。
+
+```sh
+ssh-keygen -t ed25519 -C "..."
+```
+
+接続元の端末で、SSH の公開鍵を取得。
+
+```sh
+ssh-copy-id -i ~/.ssh/id_ed25519.pub ユーザー名@mac-mini
+```
+
+接続元側の `~/.ssh/config` に以下を追記する。
+
+```
+Host mac-mini
+    HostName mac-mini
+    User ユーザー名
+    IdentityFile ~/.ssh/id_ed25519
+    AddKeysToAgent yes
+    UseKeychain yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+```
+
+以降は、下記のコマンドで接続可能となる。
+
+```sh
+ssh mac-mini
+```
+
+#### 電源設定の確認
+
+```sh
+pmset -g custom
+```
+
+```sh
+sudo pmset -a sleep 0
+sudo pmset -a autorestart 1
+sudo pmset -a womp 1
+```
+
+---
 
 ### エディター・IDE
 

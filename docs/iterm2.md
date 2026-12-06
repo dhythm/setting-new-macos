@@ -9,4 +9,4 @@
 - `Preferences > Profiles > Window` の `Transparency` を変更（Oh My Zsh の設定で透過対応が必要）
 - `Preferences > Profiles > Session` の `Automatically log session input to files in:` にチェックをつけてログを取得
 
-![](../assets/img/iterm2.png)
+![](../assets/img/iterm2.webp)

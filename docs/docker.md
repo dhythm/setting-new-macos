@@ -12,4 +12,4 @@ https://matsuand.github.io/docs.docker.jp.onthefly/desktop/mac/install/
 - Memory: 8 GB
 - Swap: 1 GB
 
-![](../assets/img/docker.png)
+![](../assets/img/docker.webp)

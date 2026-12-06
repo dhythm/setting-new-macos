@@ -8,8 +8,8 @@
 - `Sound` を `Always Show in Menu Bar` に設定
 - `Battery > Show Percentage` を ON に設定
 
-![](../assets/img/control_center_01.png)
-![](../assets/img/control_center_02.png)
+![](../assets/img/control_center_01.webp)
+![](../assets/img/control_center_02.webp)
 
 ## System Settings > Control Center（最新のOS）
 
@@ -20,4 +20,4 @@
 - `Battery > Show Percentage` を ON に設定
 - 不要なものをオフ
 
-![](../assets/img/menubar.png)
+![](../assets/img/menubar.webp)

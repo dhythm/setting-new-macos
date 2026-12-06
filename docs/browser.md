@@ -39,4 +39,4 @@ Chromeでは複数のプロファイルを作成し、それぞれ異なる設�
 - 各プロファイルで異なるGoogleアカウントにサインインできます
 - 同期機能（Sync）を有効にすることで、各プロファイルの設定をクラウドに保存・同期できます
 
-![Chrome Profile設定画面](../assets/img/chrome_profile.png)
+![Chrome Profile設定画面](../assets/img/chrome_profile.webp)

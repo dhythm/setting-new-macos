@@ -4,4 +4,4 @@
 
 - `More Space` を選択
 
-![](../assets/img/display.png)
+![](../assets/img/display.webp)

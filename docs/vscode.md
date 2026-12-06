@@ -4,7 +4,7 @@
 
 サイドバーから `EXPLORER > Open Editors` をチェックし、開いているファイルを表示する。
 
-![](../assets/img/vscode_01.png)
+![](../assets/img/vscode_01.webp)
 
 `Cmd+Shift+P > Shell Command: Install 'code' command PATH` を実行し、ショートカットコマンドにパスを通す。
 
@@ -18,7 +18,7 @@
 
 ### Sounds
 
-![](../assets/img/vscode_02.png)
+![](../assets/img/vscode_02.webp)
 
 ## Extensions
 

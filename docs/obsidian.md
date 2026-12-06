@@ -24,18 +24,18 @@
 
 ### Backlinks
 
-![](../assets/img/obsidian_settings_backlinks_01.png)
+![](../assets/img/obsidian_settings_backlinks_01.webp)
 
 ### Daily Notes
 
-![](../assets/img/obsidian_settings_daily_notes_01.png)
+![](../assets/img/obsidian_settings_daily_notes_01.webp)
 
 ### CSS snippets の使い方
 
 `.obsidian/snippets` に CSS ファイルを配置する。
 `Settings > Appearance > CSS Snippets` で CSS ファイルを有効化する。
 
-![](../assets/img/obsidian_extensions_css_snippets_01.png)
+![](../assets/img/obsidian_extensions_css_snippets_01.webp)
 
 ## Tools
 
@@ -44,12 +44,12 @@
 任意のページを保存するための Chrome 拡張。
 保存先を設定し、プロパティを追加して画像のパスを設定する。
 
-![](../assets/img/obsidian_extensions_clipper_01.png)
+![](../assets/img/obsidian_extensions_clipper_01.webp)
 
 ### [obsidian-git](https://github.com/Vinzent03/obsidian-git)
 
-![](../assets/img/obsidian_tools_git_01.png)
-![](../assets/img/obsidian_tools_git_02.png)
+![](../assets/img/obsidian_tools_git_01.webp)
+![](../assets/img/obsidian_tools_git_02.webp)
 
 https://publish.obsidian.md/git-doc/Getting+Started
 Git を使うための[認証設定](https://publish.obsidian.md/git-doc/Authentication#macOS)を行う。
@@ -60,7 +60,7 @@ git config --global credential.helper osxkeychain
 
 自動コミット・プッシュを有効化し、コミット・プルの間隔を設定する。
 
-![](../assets/img/obsidian_tools_git_03.png)
+![](../assets/img/obsidian_tools_git_03.webp)
 
 `.obsidian/workspace.json` はウィンドウの状態や履歴を保存する一時的なファイルであることから、`.gitignore` に追加して Git 管理から外す。
 
@@ -68,7 +68,7 @@ git config --global credential.helper osxkeychain
 
 `Enable JavaScript Queries` をオンにする。
 
-![](../assets/img/obsidian_extensions_dataview_01.png)
+![](../assets/img/obsidian_extensions_dataview_01.webp)
 
 ````
 ```dataviewjs
@@ -100,15 +100,15 @@ dv.table(
 
 インストール後に `Enable` をオンにする。
 
-![](../assets/img/obsidian_extensions_terminal_01.png)
+![](../assets/img/obsidian_extensions_terminal_01.webp)
 
 `Profiles` を開きます。
 
-![](../assets/img/obsidian_extensions_terminal_02.png)
+![](../assets/img/obsidian_extensions_terminal_02.webp)
 
 不要なものを消します。
 
-![](../assets/img/obsidian_extensions_terminal_03.png)
+![](../assets/img/obsidian_extensions_terminal_03.webp)
 
 ## 参考
 

@@ -12,7 +12,7 @@ brew install --cask font-noto-sans-jp
 
 ## Operator Mono Ligatures
 
-![](../assets/img/operator-mono-lig.png)
+![](../assets/img/operator-mono-lig.webp)
 
 ### 準備
 
