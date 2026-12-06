@@ -2,6 +2,8 @@
 
 ## System Settings > Control Center
 
+2026年12月06日時点で Control Center が消えて、Menu Bar が登場していた。
+
 - `Bluetooth` を表示
 - `Sound` を `Always Show in Menu Bar` に設定
 - `Battery > Show Percentage` を ON に設定
