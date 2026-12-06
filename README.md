@@ -168,11 +168,7 @@ Vim の後継エディタ。Lua による設定が可能で、拡張性が高い
 
 NeoVim ベースの IDE。設定済みの状態で使える NeoVim ディストリビューション。現状使用していない。
 
-#### [Android Studio](docs/android-studio.md)
-
-Android アプリケーション開発のための IDE。Google が提供する公式開発環境。ほぼ使用していない。
-
-### コミュニケーション
+### コミュニケーションツール
 
 - Slack
 - Zoom
@@ -197,7 +193,7 @@ Adobe の無料版。AI Native で MCP が利用できる。
 
 画像ビューア・編集ツール。軽量で高速な画像表示・編集が可能。
 
-### ターミナル
+### ターミナル（Ghostty メイン化に伴い使わなくなった）
 
 #### [iTerm2](docs/iterm2.md)
 
