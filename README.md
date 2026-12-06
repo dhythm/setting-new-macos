@@ -146,10 +146,6 @@ brew install --cask devin-cli
 brew install anomalyco/tap/opencode-v2
 ```
 
-### プログラミング言語
-
-#### [Python](docs/python.md)
-
 ### [Docker Desktop for Mac](docs/docker.md)
 
 コンテナプラットフォーム。アプリケーションをコンテナ化して、環境に依存せず実行できる。
