@@ -251,6 +251,10 @@ Adobe の無料版。AI Native で MCP が利用できる。
 
 3D モデリングツール。無料で使えて、MCP が利用可能。
 
+#### [Angelo](https://angelo.studio/download)
+
+Blender の独自フォークで、Blender の定番操作を強烈に早くしたアプリケーション。
+
 #### [Skitch](docs/image-editing.md#skitch)
 
 画面キャプチャ・画像編集ツール。テキストや枠の追加、モザイク加工などが手軽にできる。Evernote 製だが単体でも使える。
