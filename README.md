@@ -241,6 +241,13 @@ NeoVim ベースの IDE。設定済みの状態で使える NeoVim ディスト�
 - Discord
 - LINE
 
+### ユーティリティ
+
+#### [Paco](https://paco.tools/)
+
+クリップボード便利化。
+Raycast と一部の機能は被るが、クリップボードの使いやすさに特化したアプリ。
+
 ### 画像・動画編集
 
 #### [Crafting Apps](https://getartcraft.com/apps)
