@@ -1,0 +1,26 @@
+name: no png
+
+on: [push, pull_request]
+
+jobs:
+  check:
+    name: no png
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: check PNG files and references
+        run: |
+          status=0
+          files=$(git ls-files -- '*.png' '*.PNG')
+          if [ -n "$files" ]; then
+            echo "::error::PNG ファイルがあります。WebP に変換してください（scripts/png-to-webp.sh / brew install webp）"
+            echo "$files" | while read -r f; do echo "::error file=$f::PNG file: $f"; done
+            status=1
+          fi
+          refs=$(git grep -n -I -i -E '[A-Za-z0-9_./-]+\.png([^A-Za-z0-9]|$)' -- '*.md' || true)
+          if [ -n "$refs" ]; then
+            echo "::error::Markdown に .png への参照があります。.webp に書き換えてください"
+            echo "$refs" | while IFS=: read -r f l _; do echo "::error file=$f,line=$l::.png reference"; done
+            status=1
+          fi
+          exit $status
