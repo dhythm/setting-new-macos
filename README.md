@@ -29,6 +29,7 @@
 ### [一般設定](docs/general.md)（任意）
 
 - Mac の名前を変更
+- 英語環境でボイスメモだけ日本語表示に変更（iPhone の設定も併記）
 
 ### [アクセシビリティ設定](docs/accessibility.md)
 
