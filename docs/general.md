@@ -11,6 +11,8 @@
 3. `Application` で `Voice Memos`、`Language` で `Japanese（日本語）` を選び、`Add` をクリックする。
 4. ボイスメモを終了して開き直す。
 
+![Applications で Voice Memos に日本語を指定した状態](../assets/img/general_01.webp)
+
 ### iPhone の場合
 
 `Settings > Apps > Voice Memos` に `Language` が表示されていれば、日本語を選ぶ。
